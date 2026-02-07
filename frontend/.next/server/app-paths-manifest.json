@@ -1,0 +1,9 @@
+{
+  "/api/courses/route": "app/api/courses/route.js",
+  "/courses/enroll/[cid]/page": "app/courses/enroll/[cid]/page.js",
+  "/signup/page": "app/signup/page.js",
+  "/blog/page": "app/blog/page.js",
+  "/courses/page": "app/courses/page.js",
+  "/login/page": "app/login/page.js",
+  "/page": "app/page.js"
+}
